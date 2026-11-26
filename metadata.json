@@ -1,0 +1,8 @@
+{
+  "name": "Narto Drama - HD Short Drama & Reel Series Streamer",
+  "description": "Watch high-definition short dramas, mini-series, and reels with full episodes, seamless 1080p playback, auto-play, personalized watch history, and episode playlists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
